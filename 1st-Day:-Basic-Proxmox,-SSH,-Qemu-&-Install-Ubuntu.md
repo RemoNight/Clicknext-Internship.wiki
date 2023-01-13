@@ -10,7 +10,7 @@ Steps:
 ## Install Ubuntu Server
 Steps:
 1. Download Ubuntu Server
-![image](uploads/4113932e7083f3f6c4cf151ef7cb0761/image.png)
+![image](https://user-images.githubusercontent.com/77714043/212397528-97ec10d8-c9f4-4edb-81fa-597d2cb345da.png)
 2. หา Local ที่มี ISO Image <br />
 ![image](uploads/4d2385794a32d163a0401515984c771a/image.png)
 3. Completed
