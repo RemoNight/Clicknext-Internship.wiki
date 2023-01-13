@@ -15,7 +15,7 @@ Steps:
 
 2. หา Local ที่มี ISO Image
 
-![image](uploads/4d2385794a32d163a0401515984c771a/image.png)
+![image](https://user-images.githubusercontent.com/77714043/212397866-79fee392-656f-49d2-88e4-af5fb60282b2.png)
 
 3. Completed
 
