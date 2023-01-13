@@ -22,8 +22,10 @@ Steps:
 
 ## Create VM on proxmox
 Steps:
-1. Create VM <br>
-![image](uploads/415acb2b732437477e5c763adbd0efe3/image.png)
+1. Create VM 
+
+![image](https://user-images.githubusercontent.com/77714043/212397969-4be0e05a-7ceb-4fb2-b492-8428e1a8f211.png)
+
 2. เลือก Node และ ตั้งค่าพวก VM ID กับ Name
 ![image](uploads/415acb2b732437477e5c763adbd0efe3/image.png)
 3. เลือก ISO Image เช่น วันนี้โหลด ubuntu-20.04.4-live-server-amd64.iso มาใช้ (ต้อง Install ubuntu server ก่อน)
