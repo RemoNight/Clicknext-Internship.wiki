@@ -13,8 +13,10 @@ Steps:
 
 ![image](https://user-images.githubusercontent.com/77714043/212397528-97ec10d8-c9f4-4edb-81fa-597d2cb345da.png)
 
-2. หา Local ที่มี ISO Image <br />
+2. หา Local ที่มี ISO Image
+
 ![image](uploads/4d2385794a32d163a0401515984c771a/image.png)
+
 3. Completed
 
 
