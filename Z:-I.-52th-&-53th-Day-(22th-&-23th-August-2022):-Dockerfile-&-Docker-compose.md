@@ -2,6 +2,7 @@
 1. สร้าง Image และ Container Nginx และ Wordpress โดย Docker-compose เพื่อให้ Nginx (Web Server) เตะไปที่  Wordpress (Application) <br>
 2. สร้าง Image จาก Dockerfile ที่เป็นตัว Application และให้ทำการสร้าง Nginx (Web server) เพื่อเตะไปยัง Application นั้น (Clone: https://hubdev.clicknext.co.th/mwe-shipping/courier-hub-api & https://hubdev.clicknext.co.th/mwe-shipping/courier-hub-cron)
 
+![image](https://user-images.githubusercontent.com/77714043/212493808-61bcd140-3323-42b4-aaf5-0f9b1daead45.png)
 
 ### Dockerfile
 EXPOSE => เป็นการกำหนดว่า Port อะไรสามารถเข้าได้บ้าง <br>
