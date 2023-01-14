@@ -50,7 +50,7 @@ $ gcloud iam service-accounts keys create key.json --iam-account=mook-account@tr
 ![image](https://user-images.githubusercontent.com/77714043/212494195-0cf7b773-b01a-48d8-a0c8-611029f6eb24.png)
 
 4. Click Add Credentials <br>
-!
+
 ![image](https://user-images.githubusercontent.com/77714043/212494201-4278a1b3-ddf0-4663-a50f-dc1902b8acf7.png)
 
 5. Select type: Secret file -> Upload file key.json (Download file: key.json in Macbook (Method: cat key.json & copy all text on key.json on root@27.254.99.191 and then vi key.json to paste all text in key.json on Macbook)) -> Input ID -> Click Create <br>
