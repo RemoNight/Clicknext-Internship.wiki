@@ -27,26 +27,42 @@ Steps:
 ![image](https://user-images.githubusercontent.com/77714043/212397969-4be0e05a-7ceb-4fb2-b492-8428e1a8f211.png)
 
 2. เลือก Node และ ตั้งค่าพวก VM ID กับ Name
-![image](uploads/415acb2b732437477e5c763adbd0efe3/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459363-0b5bcd70-b6c1-4a0c-aaec-cc87c3c00edd.png)
+
 3. เลือก ISO Image เช่น วันนี้โหลด ubuntu-20.04.4-live-server-amd64.iso มาใช้ (ต้อง Install ubuntu server ก่อน)
-![image](uploads/12010e5b936786ee86f5698d44d07d13/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459371-9263483b-8f7f-41a0-9667-c578fa3a0d51.png)
+
 4. เลือก Bus/Device เป็น VirtIO Box <br>
-![image](uploads/42ccf51c647e0a94e47b891a40728f89/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459376-08f3aaa6-e8da-4fa4-914c-afb9437bc417.png)
+
 5. Set เป็น 4 Core <br>
-![image](uploads/f8563bbed906cdba030efb75a55a7f40/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459382-ccb2092f-d486-4226-b4aa-c707a8d17ffb.png)
+
 6. Set Memory เป็น 4096 (1024*4) <br>
-![image](uploads/35c71986f8573a130bdcd35cfd2cd14e/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459388-07a7cb72-a4d1-40c0-9c92-b221ce3cd003.png)
+
 7. Confirm (Completed)
 
 
 **Check VM**
 1. หลังจากที่สร้าง VM เรียบร้อยแล้วอย่าลืมมาลอง Login ผ่านตัว VM <br>
-![image](uploads/307531694a6e1c14162c241677de77de/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459391-11944b7d-7856-4629-90da-79472d922e87.png)
+
 2. หลังจากที่ login ได้แล้วให้ลอง ping -c3 google.com ดูว่าตัว VM นี้สามารถเชื่อม Ineternet ออกไปข้างนอกได้มั้ย 
 ถ้าได้ จะได้ผลลัพธ์ตามภาพนี้
-![image](uploads/7bf9c6741b97daf6ad5a3895a638de56/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459395-64e75dea-f1a6-4a0f-8388-91e5df35cf0d.png)
+
 3. ถ้า ping -c3 google.com แล้วไม่ได้ให้ลองไป Check Network ของตัว VM ดูว่าถูกมั้ย
-![image](uploads/54e6a65b1be91defda6debd4b65d5cd6/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459408-691023d6-ecff-4c6a-8c81-ccd5ffec4c5e.png)
+
 4. Completed
 
 
@@ -61,7 +77,9 @@ Steps:
 ## Snapshort on Proxmox
 - สามารถย้อนกลับมาแก้ไข snapshort ตัวก่อน ๆ ได้ และทุกครั้งที่แก้แล้ว Save ใหม่ระบบจะทำการ Save เป็นตัวใหม่ให้เอง (จะไม่มีการ Save ทับตัวเดิม)
 - ทุกครั้งที่จะ Take Snapshort จะต้องปิดเครื่องก่อนทุกครั้ง (init 0)
-![image](uploads/099cdaf78aee9309e5f9107f67a3bc12/image.png)
+
+![image](https://user-images.githubusercontent.com/77714043/212459420-f2c65f7f-bcf3-4828-a7b3-5fa4b9771820.png)
+
 
 
 
