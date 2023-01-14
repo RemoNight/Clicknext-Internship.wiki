@@ -1,7 +1,9 @@
 **Install Apache2 on Linux (Proxmox)**
 Steps: https://ubuntu.com/tutorials/install-and-configure-apache#1-overview หลัก ๆ ทำตามขั้นตอนลิงค์นี้
 บันทึกเพิ่มเติม: ตั้ง ServerName ว่า gci.example.com ซึ่งมันมี DomainName นี้อยู่ใน Browser จริง ๆ ทำให้ต้องมา Hosts mapping file ก่อน (ref: https://docs.rackspace.com/support/how-to/modify-your-hosts-file/) <br>
+
 ![image](https://user-images.githubusercontent.com/77714043/212459498-8dce3621-6490-4fdc-88f4-271165123fc0.png)
+
 **(เปิดด้วย Run as administrator แล้วพิมพ์ตามภาพนี้ ที่สำคัญห้ามลืม Save!!)
 ถึงจะสามารถเข้า gci.example.com ที่เราเขียนขึ้นมาได้แบบนี้
 
