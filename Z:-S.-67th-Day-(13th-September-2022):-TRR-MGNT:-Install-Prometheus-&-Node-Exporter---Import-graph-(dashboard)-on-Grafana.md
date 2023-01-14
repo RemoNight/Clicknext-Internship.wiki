@@ -1,0 +1,3 @@
+- Node Exporter เป็นตัวดึงข้อมูลต่าง ๆ ที่เกี่ยวกับ cpu ram disk จากแต่ละเครื่อง VM มาเก็บไว้แล้วส่งไปให้ Prometheus
+- Prometheus  เป็น Data Source ที่คอยรับข้อมูลต่าง ๆ จาก Node Exporter โดยจะมีการนำข้อมูลเหล่านั้นมาแสดงบน Dashboard ของ Grafana ได้ ผ่าน Metrics ของ Prometheus (ถ้าไม่มี Prometheus จะไม่สามารถเอาข้อมูลที่ Node Exporter ดึงมาแสดงได้เพราะไม่มี Metrics ที่เป็นตัวในการใช้แสดง)
+- เปรียบ Metrics เหมือน parameter
